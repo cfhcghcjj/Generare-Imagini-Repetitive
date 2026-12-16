@@ -1,0 +1,46 @@
+{
+    "loc_din": "NOTA",
+    "imagine_dupa_loc": {
+        "1": "templates/Locul_1.png",
+        "2": "templates/Locul_2.png",
+        "3": "templates/Locul_3.png",
+        "restul": "templates/Participare.png"
+    },
+    "nume_fisier": "{NUME}",
+
+    "constante": {
+        "CONCURS": "",
+        "DATA": ""
+    },
+
+    "elemente": [
+        {
+            "text": "{NUME}",
+            "x": 1123, "y": 818,
+            "marime": 72, "latime_max": 1300,
+            "aliniere": "centru", "vertical": "baza",
+            "aldin": true, "culoare": "#26231f"
+        },
+        {
+            "text": "{NOTA}",
+            "x": 1123, "y": 985,
+            "marime": 56,
+            "aliniere": "centru", "vertical": "baza",
+            "aldin": true, "culoare": "#26231f"
+        },
+        {
+            "text": "{CONCURS}",
+            "x": 1123, "y": 1233,
+            "marime": 40, "latime_max": 1050,
+            "aliniere": "centru", "vertical": "baza",
+            "culoare": "#26231f"
+        },
+        {
+            "text": "{DATA}",
+            "x": 465, "y": 1380,
+            "marime": 36, "latime_max": 440,
+            "aliniere": "centru", "vertical": "baza",
+            "culoare": "#26231f"
+        }
+    ]
+}

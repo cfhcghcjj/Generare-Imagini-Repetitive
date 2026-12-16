@@ -1,0 +1,47 @@
+{
+    "imagine": "templates/Badge.png",
+    "nume_fisier": "{NUME}",
+
+    "constante": {
+        "SCOALA": "NUMELE ȘCOLII",
+        "AN_SCOLAR": "2026/2027"
+    },
+
+    "elemente": [
+        {
+            "text": "{NUME}",
+            "x": 647, "y": 500,
+            "marime": 62, "latime_max": 700,
+            "aliniere": "centru", "vertical": "mijloc",
+            "aldin": true, "culoare": "#1f1f1f"
+        },
+        {
+            "text": "CLASA: {CLASA}",
+            "x": 647, "y": 630,
+            "marime": 46, "latime_max": 600,
+            "aliniere": "centru", "vertical": "mijloc",
+            "culoare": "#2b2b2b"
+        },
+        {
+            "text": "{SCOALA}",
+            "x": 647, "y": 858,
+            "marime": 56, "latime_max": 700,
+            "aliniere": "centru", "vertical": "mijloc",
+            "aldin": true, "culoare": "#5a4010"
+        },
+        {
+            "text": "AN ȘCOLAR: {AN_SCOLAR}",
+            "x": 647, "y": 1002,
+            "marime": 28, "latime_max": 330,
+            "aliniere": "centru", "vertical": "mijloc",
+            "aldin": true, "culoare": "#6b4a12"
+        },
+        {
+            "tip": "imagine",
+            "activ": false,
+            "fisier": "templates/logo.png",
+            "x": 647, "y": 190,
+            "latime_max": 220, "inaltime_max": 220
+        }
+    ]
+}
